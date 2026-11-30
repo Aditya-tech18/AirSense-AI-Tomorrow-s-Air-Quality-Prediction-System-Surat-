@@ -1,0 +1,7 @@
+psi:
+  bins: 10
+  drift_warning: 0.1
+  drift_critical: 0.2
+retraining:
+  later_training_fraction: 0.7
+  minimum_mae_improvement: 0.10

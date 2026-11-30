@@ -34,7 +34,23 @@ def train(params_path: Path) -> None:
     fingerprint = hashlib.sha256(paths["train"].read_bytes()).hexdigest()
 
     mlflow.set_tracking_uri(f"sqlite:///{root / 'mlflow.db'}")
-    mlflow.set_experiment(settings["experiment_name"])
+
+    # Use a fresh, writable local artifact store instead of the stale
+    # /workspace artifact location saved in the original MLflow experiment.
+    experiment_name = f"{settings['experiment_name']}-local"
+    artifact_root = (root / "mlartifacts").resolve()
+    artifact_root.mkdir(parents=True, exist_ok=True)
+
+    experiment = mlflow.get_experiment_by_name(experiment_name)
+    if experiment is None:
+        experiment_id = mlflow.create_experiment(
+            experiment_name,
+            artifact_location=artifact_root.as_uri(),
+        )
+    else:
+        experiment_id = experiment.experiment_id
+
+    mlflow.set_experiment(experiment_id=experiment_id)
     common = {
         "data_sha256": fingerprint,
         "training_rows": int(training.sum()),

@@ -31,23 +31,23 @@ data_issues:
     true_levels: 3
 tracking:
   experiment_name: MP252-next-day-pm25
-  best_run_id: 8339f096e8c6456fad196c36df6428ea
+  best_run_id: 58fd0c662af04ca69dae0b40fcb92679
   registered_model_name: mp252-pm25-regressor
-  champion_version: 1
+  champion_version: 3
 monitoring:
   psi:
-    pm25_today: null
-    wind_kmph: null
-    humidity_pct: null
-    temp_c: null
-    traffic_index: null
-    stubble_fires: null
-  most_drifted_feature: null
+    pm25_today: 0.02353373433970871
+    wind_kmph: 0.04337004798241998
+    humidity_pct: 0.035939331217200436
+    temp_c: 0.05217091448036316
+    traffic_index: 0.06672365862637973
+    stubble_fires: 6.783081894341086
+  most_drifted_feature: stubble_fires
   mae_by_group:
-    Central: null
-    Residential: null
-    Industrial: null
-  worst_served_group: null
-  mae_v1_on_check: null
-  mae_v2_on_check: null
-  decision: null
+    Central: 39.04144869044641
+    Industrial: 130.0686063989991
+    Residential: 36.53309742288253
+  worst_served_group: Industrial
+  mae_v1_on_check: 65.32063986670512
+  mae_v2_on_check: 26.432756539271463
+  decision: promote_v2

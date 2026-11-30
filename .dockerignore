@@ -1,0 +1,16 @@
+.git
+.github
+.venv
+__pycache__
+.pytest_cache
+.mypy_cache
+.ruff_cache
+*.pyc
+*.pyo
+*.DS_Store
+mlflow.db
+mlartifacts
+notebooks
+predictions
+tests
+.env
