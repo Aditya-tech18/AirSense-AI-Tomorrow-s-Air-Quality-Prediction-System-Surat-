@@ -285,7 +285,27 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <!-- 3D Map Visual -->
           <div class="xl:col-span-8 relative rounded-xl overflow-hidden border border-primary/25 bg-surface-container-lowest min-h-[420px] shadow-xl shadow-shadow/10">
             <div class="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-primary-container via-air-breeze to-primary-container z-20"></div>
-            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD-2IIwomd-nANaX3P-0KzmuvrNIxQl2930u--kBlJEOW9vApXWlNJSjwHTcIK2jrulC-tom9SbKGvVW-wu8maDGMkwlz1UtJclasEpO_0fBGXMsydOSjrRZfsSRl1ME7W_FJWbyZ83vzVYwF4W4Qlf4U3WzA0YVjJGO0y2KPjioSp1IIGMIhAwC_E-EW71CWJFFE5aQWqNJJu5fgYWJpdb4pKZLIJ9cPvvp3MLUIpupC4z3xcgy5inO1V3U1TkAHuXMYk" alt="Isometric 3D visualization of Surat city zones and Tapi River" class="absolute inset-0 w-full h-full object-cover">
+            <div class="absolute inset-0 overflow-hidden bg-gradient-to-br from-sky-100 via-slate-100 to-teal-100" role="img" aria-label="Conceptual isometric illustration of Surat city zones and Tapi River">
+              <svg class="w-full h-full" viewBox="0 0 1000 620" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <defs>
+                  <linearGradient id="river" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#0e7490"/></linearGradient>
+                  <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#dbeafe"/><stop offset="1" stop-color="#ccfbf1"/></linearGradient>
+                  <pattern id="streets" width="54" height="54" patternUnits="userSpaceOnUse"><path d="M0 0H54M0 0V54" stroke="#94a3b8" stroke-opacity=".28" stroke-width="2"/></pattern>
+                </defs>
+                <path d="M0 0H1000V620H0Z" fill="url(#ground)"/>
+                <path d="M0 0H1000V620H0Z" fill="url(#streets)"/>
+                <path d="M-40 455 C180 350 260 520 430 390 S730 250 1040 355 L1040 475 C760 370 650 520 440 505 S180 440 -40 565Z" fill="url(#river)" opacity=".9"/>
+                <path d="M-20 510 C190 405 270 560 450 435 S760 300 1020 400" fill="none" stroke="#e0f2fe" stroke-width="8" opacity=".8"/>
+                <g stroke="#64748b" stroke-width="2" stroke-linejoin="round">
+                  <g fill="#99f6e4"><path d="M100 205l95-55 95 55-95 55z"/><path d="M100 205v105l95 55V260z" fill="#5eead4"/><path d="M195 260v105l95-55V205z" fill="#0d9488"/></g>
+                  <g fill="#bfdbfe"><path d="M365 115l115-66 115 66-115 66z"/><path d="M365 115v135l115 66V181z" fill="#93c5fd"/><path d="M480 181v135l115-66V115z" fill="#3b82f6"/></g>
+                  <g fill="#fed7aa"><path d="M660 230l105-60 105 60-105 60z"/><path d="M660 230v125l105 60V290z" fill="#fdba74"/><path d="M765 290v125l105-60V230z" fill="#c2410c"/></g>
+                  <g fill="#cbd5e1"><path d="M220 390l70-40 70 40-70 40z"/><path d="M220 390v75l70 40v-75z" fill="#94a3b8"/><path d="M290 430v75l70-40v-75z" fill="#64748b"/></g>
+                </g>
+                <g fill="#0f172a" opacity=".55"><circle cx="155" cy="185" r="7"/><circle cx="480" cy="95" r="7"/><circle cx="765" cy="210" r="7"/></g>
+                <text x="55" y="575" fill="#155e75" font-size="20" font-family="Arial,sans-serif" font-weight="700">TAPI RIVER • CONCEPTUAL CITY ZONES</text>
+              </svg>
+            </div>
             <div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/70 via-transparent to-surface-container-lowest/30"></div>
 
             <div class="relative z-10 p-gutter-md flex flex-wrap items-center justify-between gap-gutter-sm">
